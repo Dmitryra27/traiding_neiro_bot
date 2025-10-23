@@ -1,0 +1,10 @@
+pybit
+pandas
+numpy
+scikit-learn
+torch
+ta-lib
+plotly
+python-dotenv
+ccxt
+wallet

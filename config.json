@@ -1,0 +1,29 @@
+{
+  "symbol": "SOLUSDT",
+  "leverage": 1,
+  "max_position_size": 2,
+  "down_percent": -2.0,
+  "up_percent": 2.0,
+  "rsi_down": 30,
+  "rsi_up": 70,
+  "lot_down_percent": 35,
+  "lot_up_percent": 30,
+  "min_lot_size": 0.1,
+  "slippage_tolerance": 0.05,
+  "order_offset": 0.005,
+  "prediction_horizon": 5,
+  "timeframe": "5m",
+  "lookback_window": 60,
+  "models": {
+    "classifier": {
+      "name": "lstm_classifier",
+      "epochs": 10,
+      "batch_size": 32
+    },
+    "regressor": {
+      "name": "lstm_regressor",
+      "epochs": 8,
+      "batch_size": 32
+    }
+  }
+}
